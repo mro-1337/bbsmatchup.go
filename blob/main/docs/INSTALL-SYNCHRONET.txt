@@ -1,0 +1,43 @@
+INSTALLING BBS MATCH UP ON SYNCHRONET
+
+1. Make a folder called "bbsmatchup" inside Synchronet's xtrn folder and
+   unpack everything into it:
+      Windows   C:\sbbs\xtrn\bbsmatchup
+      Linux     /sbbs/xtrn/bbsmatchup
+   On Linux, also run:  chmod +x bbsmatchup
+   and make sure the user that runs Synchronet can write to that folder.
+
+2. Install it. Either way below works.
+
+   THE QUICK WAY
+     Open a command prompt in Synchronet's exec folder and run:
+        jsexec install-xtrn ../xtrn/bbsmatchup
+
+   BY HAND, IN SCFG
+     Go to External Programs > Online Programs (Doors), choose a section,
+     add a program, and set:
+        Online Program Name         BBS Match Up
+        Internal Code               MATCHUP
+        Start-up Directory          ../xtrn/bbsmatchup
+        Command Line                bbsmatchup%. %f
+        Multiple Concurrent Users   Yes
+        I/O Method                  Socket
+        Native Executable           Yes
+        Use Shell or New Context    No
+        BBS Drop File Type          Mystic  DOOR32.SYS
+        Place Drop File In          Node Directory
+     "%." becomes ".exe" on Windows and nothing on Linux.
+     "%f" is the path to the drop file.
+
+3. Restart the terminal server, or let it recycle, then call your BBS and
+   run the door.
+
+SHOWING THE HIGH SCORES
+   Point a bulletin at  xtrn/bbsmatchup/data/scores.ans
+
+IF IT DOES NOT START
+   "cannot use socket"     Check that I/O Method is Socket and Native
+                           Executable is Yes.
+   "expected 11" lines     The drop file type is wrong. Choose DOOR32.SYS.
+   "cannot open its score  The BBS cannot write to the data folder.
+    file"

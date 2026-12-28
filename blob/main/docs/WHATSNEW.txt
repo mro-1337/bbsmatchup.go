@@ -1,0 +1,25 @@
+BBS MATCH UP - WHAT CHANGED
+
+Version numbers: the first number is for big changes, the second for new
+features, and the third for fixes and small touches.
+To see which version you have, look at the title screen or run:
+  bbsmatchup -version
+
+1.1.2   28 December 2026
+  - Pictures now show in GoTerm.
+  - JPEG XL files no longer use a feature some terminals cannot decode.
+  - Press G on the title screen to try another graphics mode.
+
+1.1.1   28 December 2026
+  - The version number now shows on the title screen.
+  - Download names include the version number.
+  - Added this file.
+
+1.1     28 December 2026
+  - Added music: a menu theme, one track for each level type, and Marble Mode.
+  - Music and effects are now 16-bit PCM sound. ANSI music is gone.
+  - Separate switches: M for music, S for sound effects.
+  - The High Tide splash sound now plays.
+
+1.0     27 December 2026
+  - First release.

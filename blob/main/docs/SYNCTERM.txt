@@ -1,0 +1,33 @@
+PLAYING BBS MATCH UP IN SYNCTERM
+
+GRAPHICS
+   Use SyncTERM 1.4 or later for JPEG XL. Older versions with sixel support
+   get sixel pictures, and anything else gets plain ANSI.
+   Edit the BBS entry and set Screen Mode to 80x25 (or leave it on Current
+   if that is already 80x25). Other modes with a different text size may
+   get sixel or ANSI instead.
+   On the first visit SyncTERM downloads the pictures and keeps them, so
+   later visits start faster.
+
+MUSIC AND SOUND
+   Use SyncTERM 1.10 or later. Music and effects are PCM sound files that
+   SyncTERM keeps after the first visit, so the first play of each level
+   can take a moment to load.
+   Press M for music and S for sound effects.
+   If you hear effects but the game shows no music switch, your copy of
+   SyncTERM cannot decode sound files. On Linux, installing the libsndfile
+   library may fix that.
+   Older versions of SyncTERM play the game without sound.
+
+MOUSE
+   Click a piece, then the one next to it, or drag it that way.
+   Right-click cancels or goes back.
+   If clicks do nothing, press Alt+O. That turns BBS mouse support on
+   and off in SyncTERM.
+
+OTHER TERMINALS
+   GoTerm shows JPEG XL graphics and plays the music and effects.
+   If the pictures are missing but the words show, press G on the title
+   screen to try another graphics mode.
+   Terminals that report sixel support get the sixel version when the
+   window is big enough. Sound is only sent to SyncTERM.

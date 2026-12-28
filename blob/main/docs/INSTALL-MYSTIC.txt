@@ -1,0 +1,33 @@
+INSTALLING BBS MATCH UP ON MYSTIC
+
+1. Make a folder for the game and unpack everything into it:
+      Windows   C:\mystic\doors\bbsmatchup
+      Linux     /mystic/doors/bbsmatchup
+   On Linux, also run:  chmod +x bbsmatchup
+   and make sure the user that runs Mystic can write to that folder.
+
+2. Start Mystic's configuration:
+      Windows   mystic.exe -cfg
+      Linux     ./mystic -cfg
+   Go to Editors > Menu Editor, pick your theme, then your doors menu.
+
+3. Add a menu item (press / and then I to insert) and set:
+      Display Text   whatever you want callers to see
+      Hot Key        the key that starts the game, for example M
+      Command        D3   (Execute DOOR32 program)
+      Data           Windows:  C:\mystic\doors\bbsmatchup\bbsmatchup.exe %P
+                     Linux:    /mystic/doors/bbsmatchup/bbsmatchup %P
+   "%P" is the node's temp folder, where Mystic writes door32.sys.
+   Use your own path if Mystic lives somewhere else.
+
+4. Save, call your BBS, and press the hot key.
+
+SHOWING THE HIGH SCORES
+   Display the file  doors/bbsmatchup/data/scores.ans  from a menu item.
+
+IF IT DOES NOT START
+   "no DOOR32.SYS in ..."  Use command D3. DD makes other drop files.
+   "cannot use socket"     Check that the command is D3.
+   Linux: nothing happens  Mystic runs doors through /bin/sh. Run the program
+                           once by hand with -local to see any message, and
+                           try adding -stdio to the end of the Data line.
