@@ -1,7 +1,5 @@
 # BBS Match Up
 
-![Title screen](docs/images/title.png)
-
 **A match-three door game for bulletin board systems.** Swap neighbouring
 pieces, line up three or more, and set off chain reactions. Every level has its
 own icons, its own music and its own way to win.
@@ -20,8 +18,6 @@ It runs as a single program on Windows and Linux, with everything built in.
 
 ## The levels
 
-![Level list](docs/images/level-list.png)
-
 | | Level | Mode | How to win |
 |---|---|---|---|
 | 1 | Switchboard | Switch On | Matches light the squares under them. Light all 56 before your moves run out. |
@@ -36,15 +32,7 @@ It runs as a single program on Windows and Linux, with everything built in.
 After level 8 the cycle starts again with tougher goals. Clearing a level opens
 the next one and earns one to three diamonds, depending on how well you did.
 
-| | |
-|---|---|
-| ![Sweet Shop](docs/images/sweet-shop.png) | ![Launch Pad](docs/images/launch-pad.png) |
-| ![Low Tide](docs/images/low-tide.png) | ![Back Forty](docs/images/back-forty.png) |
-| ![Jam Session](docs/images/jam-session.png) | ![Sports Session](docs/images/sports-session.png) |
-
 ## Marble Mode
-
-![Marble Mode](docs/images/marble-mode.png)
 
 No goals, no move limit and no power pieces. Every swap has to make a match,
 and the game ends when none are left.
@@ -70,8 +58,6 @@ Swap two power pieces together for something bigger.
   triple, and so on.
 - Winning with moves or time to spare earns a bonus.
 - Your Levels score is your best score on each level, added together.
-
-![High scores](docs/images/high-scores.png)
 
 ## Controls
 
